@@ -67,7 +67,8 @@ while (i < n) {
   if (i >= n) break;
   const s = i;
   let code = 0;
-  while (i < n && buf[i] >= 97) { code = code * 27 + (buf[i] - 96); i++; }
+  let c;
+  while (i < n && (c = buf[i]) >= 97) { code = code * 27 + (c - 96); i++; }
   const len = i - s;
   if (len <= 3) {
     direct[code]++;
